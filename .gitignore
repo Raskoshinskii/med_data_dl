@@ -1,0 +1,5 @@
+.venv
+.vscode
+*.pkl
+.pt_tmp
+lightning_logs
